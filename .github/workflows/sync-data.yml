@@ -51,6 +51,11 @@ jobs:
           curl -fsSL "https://raw.githubusercontent.com/KingofGames02/Free-Fire-Items-Library/main/Data/live/loc_zh_tw.txt" \
             -o loc_zh-tw.txt
 
+      - name: Tải LocHotFix.json (Live, text mới bổ sung)
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/KingofGames02/Free-Fire-Items-Library/main/Data/live/LocHotFix.json" \
+            -o LocHotFix.json
+
       # Nhân bản dữ liệu thô (Name/Desc còn ở dạng TXT_...) làm nguồn cho bản VN và TW,
       # PHẢI làm TRƯỚC bước resolve EN vì resolve-loc.js ghi đè trực tiếp vào file.
       - name: Tạo bản sao dữ liệu thô cho ItemsData_vn.json và ItemsData_tw.json
@@ -87,9 +92,9 @@ jobs:
 
       - name: Resolve Name/Desc dạng TXT_... thành text thật (EN, VN, TW chính thức, Advance)
         run: |
-          node resolve-loc.js ItemsData_en.json FF_LocId.json loc_en.txt
-          node resolve-loc.js ItemsData_vn.json FF_LocId.json loc_vn.txt
-          node resolve-loc.js ItemsData_tw.json FF_LocId.json loc_zh-tw.txt
+          node resolve-loc.js ItemsData_en.json FF_LocId.json loc_en.txt en
+          node resolve-loc.js ItemsData_vn.json FF_LocId.json loc_vn.txt vn
+          node resolve-loc.js ItemsData_tw.json FF_LocId.json loc_zh-tw.txt zh-tw
           node resolve-loc.js ItemsData_en_advance.json FFAdv_LocId.json loc_en_advance.txt
 
       # Chạy các bước NHANH trước (súng + wishlist) để chúng luôn xong dù fetch icons có chậm/treo.
