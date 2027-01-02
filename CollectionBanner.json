@@ -991,7 +991,7 @@
     },
     {
         "itemID": 901000110,
-        "name": "Black Death",
+        "name": "Black End",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_plague_doctor_02",
@@ -1162,7 +1162,7 @@
     },
     {
         "itemID": 901000129,
-        "name": "Blood Moon's Night",
+        "name": "Lunar Mars",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_bloodmoon",
@@ -1225,7 +1225,7 @@
     },
     {
         "itemID": 901000136,
-        "name": "Day of Death",
+        "name": "Golden Hope",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_apocalypse_02",
@@ -1234,7 +1234,7 @@
     },
     {
         "itemID": 901000137,
-        "name": "Mask of Death",
+        "name": "Mask of Mayhem",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_EP_WarDeath01",
@@ -1477,7 +1477,7 @@
     },
     {
         "itemID": 901000164,
-        "name": "Deadly Killer",
+        "name": "Cold Gunman",
         "sortID": 1,
         "sourceType": 1,
         "icon": "Icon_callsign_basebg_16_Hitman",
@@ -1621,7 +1621,7 @@
     },
     {
         "itemID": 901000180,
-        "name": "Blood Rush",
+        "name": "Samurai's Rage",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Bloodmoonmk2_EP_A",
@@ -1630,7 +1630,7 @@
     },
     {
         "itemID": 901000181,
-        "name": "Blood Price",
+        "name": "Stealth Honor",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Bloodmoonmk2_EP_B",
@@ -1639,7 +1639,7 @@
     },
     {
         "itemID": 901000182,
-        "name": "Blood Revenge",
+        "name": "Red Lurk",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Bloodmoonmk2_FP",
@@ -1783,7 +1783,7 @@
     },
     {
         "itemID": 901000199,
-        "name": "Ship of Death",
+        "name": "Towards Nowhere Banner",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Piratemk2_EP_A",
@@ -2413,7 +2413,7 @@
     },
     {
         "itemID": 901000269,
-        "name": "Death is coming",
+        "name": "The End Is Coming",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Death2020",
@@ -2539,7 +2539,7 @@
     },
     {
         "itemID": 901000283,
-        "name": "Greenish death",
+        "name": "Greenish Disaster",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Faimplague2",
@@ -3142,7 +3142,7 @@
     },
     {
         "itemID": 901026001,
-        "name": "Bloodwing City",
+        "name": "Batwing City",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Vampirebat_EP_A",
@@ -3151,7 +3151,7 @@
     },
     {
         "itemID": 901026002,
-        "name": "Bloodsuckers",
+        "name": "Batwing",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Vampirebat_EP_B",
@@ -4015,7 +4015,7 @@
     },
     {
         "itemID": 901029017,
-        "name": "BR-Ranked Heroic",
+        "name": "BR Ranked Heroic",
         "sortID": 1,
         "sourceType": 3,
         "icon": "Icon_callsign_basebg_BRRank_New",
@@ -4564,7 +4564,7 @@
     },
     {
         "itemID": 901031031,
-        "name": "Blood Ink",
+        "name": "Red Ink",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Jumpsuit2",
@@ -5581,7 +5581,7 @@
     },
     {
         "itemID": 901035002,
-        "name": "Death Tooth Banner",
+        "name": "Shark Tooth Banner",
         "sortID": 1,
         "sourceType": 5,
         "icon": "Icon_callsign_basebg_Deepseasharks_EP_B",
@@ -5977,7 +5977,7 @@
     },
     {
         "itemID": 901036022,
-        "name": "Deatheye's Pistol Banner",
+        "name": "Silent Pistol Banner",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Sniper_EU",
@@ -8092,7 +8092,7 @@
     },
     {
         "itemID": 901048008,
-        "name": "Crystalline Wonder Banner",
+        "name": "Rang Barse Banner",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Holi25",
@@ -8551,7 +8551,7 @@
     },
     {
         "itemID": 901050015,
-        "name": "Light Fest Theme Banner",
+        "name": "Diwali Theme Banner",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Diwali25",
@@ -8767,7 +8767,7 @@
     },
     {
         "itemID": 901052002,
-        "name": "Beat Carnival Banner",
+        "name": "Holi Banner",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Carnival26",
@@ -9316,10 +9316,217 @@
     },
     {
         "itemID": 901055013,
-        "name": "Magma Fusion Banner",
+        "name": "Wrath of Phoenix Banner",
         "sortID": 1,
         "sourceType": 4,
         "icon": "Icon_callsign_basebg_Diwali26",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056001,
+        "name": "Frey Banner",
+        "sortID": 1,
+        "sourceType": 1,
+        "icon": "Icon_callsign_basebg_SilverBladeMan",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056002,
+        "name": "Before Dawn Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_Silverblade",
+        "effectRes": "VFX_Flash_Banner_Silverblade",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056003,
+        "name": "Stellar Hydro Banner",
+        "sortID": 1,
+        "sourceType": 5,
+        "icon": "Icon_callsign_basebg_Aquarius27",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056004,
+        "name": "Catpow! Banner",
+        "sortID": 1,
+        "sourceType": 5,
+        "icon": "Icon_callsign_basebg_Bluecat",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056005,
+        "name": "Born Wild Banner",
+        "sortID": 1,
+        "sourceType": 5,
+        "icon": "Icon_callsign_basebg_Bonestyle",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056006,
+        "name": "Color Burst Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_Colorfest27",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056007,
+        "name": "BR-Ranked Basic Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_H1",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056008,
+        "name": "BR-Ranked Intermediate Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_H2",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056009,
+        "name": "BR-Ranked Premium Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_H3",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056010,
+        "name": "BR-Ranked Basic Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_M1",
+        "effectRes": "VFX_Flash_Banner_27Rank_M1",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056011,
+        "name": "BR-Ranked Intermediate Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_M2",
+        "effectRes": "VFX_Flash_Banner_27Rank_M2",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056012,
+        "name": "BR-Ranked Premium Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27Rank_M3",
+        "effectRes": "VFX_Flash_Banner_27Rank_M3",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056013,
+        "name": "CS-Ranked Basic Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_H1",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056014,
+        "name": "CS-Ranked Intermediate Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_H2",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056015,
+        "name": "CS-Ranked Premium Heroic Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_H3",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056016,
+        "name": "CS-Ranked Basic Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_M1",
+        "effectRes": "VFX_Flash_Banner_27CSRank_M1",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056017,
+        "name": "CS-Ranked Intermediate Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_M2",
+        "effectRes": "VFX_Flash_Banner_27CSRank_M2",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056018,
+        "name": "CS-Ranked Premium Master Banner",
+        "sortID": 1,
+        "sourceType": 3,
+        "icon": "Icon_callsign_basebg_27CSRank_M3",
+        "effectRes": "VFX_Flash_Banner_27CSRank_M3",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056019,
+        "name": "Create in Style Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_Cocreation27_2",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056020,
+        "name": "Mega Chamoy Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_SpicyS1_CT1",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056021,
+        "name": "Graffiti Kelly Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_PMI01",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056022,
+        "name": "Graffiti Alvaro Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_PMI02",
+        "effectRes": "",
+        "notInCDN": false
+    },
+    {
+        "itemID": 901056023,
+        "name": "Run Kelly Run Banner",
+        "sortID": 1,
+        "sourceType": 4,
+        "icon": "Icon_callsign_basebg_RKR",
         "effectRes": "",
         "notInCDN": false
     }
