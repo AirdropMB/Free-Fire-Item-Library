@@ -55,8 +55,8 @@ function loadLocMap() {
 
 function loadLocLines() {
     const raw = fs.readFileSync(locTextPath, 'utf8');
-    // File dùng \r\n giữa các dòng
-    return raw.split(/\r\n/);
+    // File nguồn có thể dùng \n hoặc \r\n
+    return raw.split(/\r?\n/);
 }
 
 // Nhận diện 1 chuỗi có phải "loc-key" (chưa resolve) hay không: dựa vào việc
@@ -74,9 +74,20 @@ function looksLikeLocKey(str) {
     return /^[A-Za-z0-9_]+$/.test(str);
 }
 
+// Text mới nằm trong LocHotFix.json (mục có new: true), giống cách web nguồn đang làm.
+// Chỉ dùng khi truyền mã ngôn ngữ (en, vn, zh-tw) làm tham số thứ 4.
+const lang = process.argv[5];
+const hotfix = new Map();
+const hotfixPath = path.join(__dirname, 'LocHotFix.json');
+if (lang && fs.existsSync(hotfixPath)) {
+    Object.values(JSON.parse(fs.readFileSync(hotfixPath, 'utf8')))
+        .forEach(e => { if (e && e.new) hotfix.set(e.id, e[lang] || e.en); });
+}
+
 function resolveKey(key, locMap, lines) {
     if (typeof key !== 'string' || !key) return key;
     if (!looksLikeLocKey(key)) return key; // không giống key (có thể đã là text thật) -> giữ nguyên
+    if (hotfix.get(key)) return hotfix.get(key).trim();
     const row = locMap.get(key);
     if (row === undefined) return key; // không tìm thấy key -> giữ nguyên
     const idx = row - 1;
