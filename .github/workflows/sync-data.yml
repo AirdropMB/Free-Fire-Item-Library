@@ -48,7 +48,7 @@ jobs:
             -o loc_en.txt
           curl -fsSL "https://raw.githubusercontent.com/KingofGames02/Free-Fire-Items-Library/main/Data/live/loc_vn.txt" \
             -o loc_vn.txt
-          curl -fsSL "https://raw.githubusercontent.com/KingofGames02/Free-Fire-Items-Library/main/Data/live/loc_zh-tw.txt" \
+          curl -fsSL "https://raw.githubusercontent.com/KingofGames02/Free-Fire-Items-Library/main/Data/live/loc_zh_tw.txt" \
             -o loc_zh-tw.txt
 
       # Nhân bản dữ liệu thô (Name/Desc còn ở dạng TXT_...) làm nguồn cho bản VN và TW,
